@@ -24,7 +24,7 @@ Welcome to the CAV_Spec wiki!
 
 ## 12 Merging
 
-- Environment: Highway, near one of the exits.
+- Environment: Overpass Bridge, near one of the exits.
 - Speed: 20MPH
 - Behavior
   - Left Car
