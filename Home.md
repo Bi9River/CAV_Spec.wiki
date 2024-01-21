@@ -33,5 +33,5 @@ Welcome to the CAV_Spec wiki!
     - Finally cut in
   - CV
     - Terminal
-      - Display "✉️ left vehicle trying to merge" and "⚠️Warning: Red Light" (Not sure if the emoji can be drawn in the scene), at the same time, the voice assistant speaks, "The left vehicle is trying to merge" and "Warning: red light".
+      - Display "✉️ left vehicle trying to merge" and "⚠️Warning: Red Light" (Not sure if the emoji can be drawn in the scene); at the same time, the voice assistant speaks, "Warning: red light".
     - Keep the speed
