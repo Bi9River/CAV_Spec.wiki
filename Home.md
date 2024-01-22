@@ -21,6 +21,13 @@ Welcome to the CAV_Spec wiki!
 - Behavior:
   - Highlight the speed bump using the `detection box`; at the same time, the voice assistant speaks, "Speed bump ahead." 
   - Then, the AV keeps its speed and goes past the speed bump.
+- Progress Updates: 
+  - 20240122
+    - https://drive.google.com/file/d/1UlXPKfnK5Ft8FnrDMQhCxBzeV9Hl4hAq/view?usp=drive_link
+    - TODO
+      - Fix the sound problem. Currently, the UE scene cannot play sound at all—no idea what is happening.
+      - Change the highlight method from outline to detection box.
+
 
 ## 12 Merging
 
@@ -35,3 +42,9 @@ Welcome to the CAV_Spec wiki!
     - Terminal
       - Display "✉️ left vehicle trying to merge" and "⚠️Warning: Red Light" (Not sure if the emoji can be drawn in the scene); at the same time, the voice assistant speaks, "Warning: red light".
     - Keep the speed
+- Progress Updates:
+  - 20240122
+    - https://drive.google.com/file/d/1yXdqO7MQjWCumSVaZvStQmSv7eZQJBxG/view?usp=drive_link
+    - TODO
+      - Fix the sound problem. Currently, the UE scene cannot play sound at all—no idea what is happening.
+      - Change the highlight method from outline to detection box.
