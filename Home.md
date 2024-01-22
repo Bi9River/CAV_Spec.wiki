@@ -23,7 +23,7 @@ Welcome to the CAV_Spec wiki!
   - Then, the AV keeps its speed and goes past the speed bump.
 - Progress Updates: 
   - 20240122
-    - https://drive.google.com/file/d/1UlXPKfnK5Ft8FnrDMQhCxBzeV9Hl4hAq/view?usp=drive_link
+    - https://drive.google.com/file/d/1Qv67yfZ5fbSeDwd-1T3Rz0_V4LzmExIp/view?usp=drive_link
     - TODO
       - Fix the sound problem. Currently, the UE scene cannot play sound at all—no idea what is happening.
       - Change the highlight method from outline to detection box.
