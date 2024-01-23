@@ -6,7 +6,7 @@ Welcome to the CAV_Spec wiki!
 
 $by\ 57$
 
-**Please refer to the markdown files to see the detailed development progress of corresponding scenarios.**
+**Please refer to different pages (navigation is in the right side) to see the detailed development progress of corresponding scenarios.**
 
 ## Resources
 
